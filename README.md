@@ -19,10 +19,6 @@ Still in development. The licence is currently a draft, and the technical side i
 
 The goal is not just to put a copyright notice on a file but to find ways of actually enforcing these restrictions where possible.
 
-## Contributing
-
-Feel free to open an issue or submit a pull request if you have any ideas or want to help.
-
 ## Licence
 
 The software will be released under the MIT License. The OpenNoAI content licence will be separate and free for anyone to use.
